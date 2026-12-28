@@ -2,7 +2,7 @@
 
 A machine learning project that estimates the price of a used car from details such as brand, model, year, kilometres driven and fuel type. It includes an interactive Streamlit app.
 
-**Live app:** link will be added after deployment
+**Live app:** https://car-dheko-price-abdul.streamlit.app/
 
 ## Results
 
